@@ -1,0 +1,1 @@
+//write a fxn with default argument and calling it with or without parameter 
